@@ -1,6 +1,129 @@
 [
   {
-    "date": "September 14, 2026",
+    "date": "November 28, 2026",
+    "games": [
+      {
+        "name": "Black Rain",
+        "changes": [
+          {
+            "action": "Added:",
+            "version": "ver.0.030f"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.030g"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.031"
+          }
+        ]
+      },
+      {
+        "name": "ETCETERA",
+        "changes": [
+          {
+            "action": "Added:",
+            "version": "ver.0.03"
+          }
+        ]
+      },
+       {
+        "name": "Illove Dream",
+        "changes": [
+          {
+            "action": "Added:",
+            "version": "ver.0.02a"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.04a"
+          }
+        ]
+      },
+      {
+        "name": "Iume Niqui",
+        "changes": [
+          {
+            "action": "Added:",
+            "version": "ver.0.1"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.1.1"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.1.2"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.1.3"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.1.4"
+          }
+        ]
+      },
+      {
+        "name": "Note Dream",
+        "changes": [
+          {
+            "action": "Edited:",
+            "description": "old ver.0.00 was renamed to ver.0.00 Demo"
+          },
+          {
+            "action": "Edited:",
+            "description": "old ver.0.00a was renamed to ver.0.00a Demo"
+          },
+          {
+            "action": "Edited:",
+            "description": "old ver.0.00b was renamed to ver.0.00b Demo"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.00"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.00a"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.01"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.01a"
+          }
+        ]
+      },
+      {
+        "name": "Yume 2kki",
+        "changes": [
+          {
+            "action": "Added:",
+            "version": "ver.0.129e"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.129f"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.129g"
+          },
+          {
+            "action": "Added:",
+            "version": "ver.0.129h"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "September 15, 2026",
     "games": [
       {
         "name": "Body",
